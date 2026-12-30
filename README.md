@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.pricebell.dev"><img src="images/banner.png" alt="Google Shopping Search API by PriceBell" width="100%"></a>
+  <a href="https://www.pricebell.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-shopping-search-api"><img src="images/banner.png" alt="Google Shopping Search API by PriceBell" width="100%"></a>
 </p>
 
 # Google Shopping Search API
 
-[![Get API key](https://img.shields.io/badge/PriceBell-Get%20an%20API%20key-111827)](https://www.pricebell.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.pricebell.dev/docs) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Get API key](https://img.shields.io/badge/PriceBell-Get%20an%20API%20key-111827)](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **PriceBell Google Shopping Search API** returns Google Shopping search results (sponsored included) in any of 34 countries, so you can find the product ID of a product, with its title, image, price and rating.
 
@@ -30,7 +30,7 @@ Use it to let users pick a product by name before tracking it, or to look up pro
 
 ## How it works
 
-1. **[Create a PriceBell account](https://www.pricebell.dev/signup)** and copy your API key from [your account](https://www.pricebell.dev/app#api).
+1. **[Create a PriceBell account](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api)** and copy your API key from [your account](https://www.pricebell.dev/app?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api#api).
 2. **Call `https://www.pricebell.dev/api/v1`** with the header `Authorization: Bearer YOUR_API_KEY`.
 3. **Use the result** in your app, or let PriceBell email you when a price moves.
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 Google Shopping search results (sponsored included), to find the product ID of a product. Free, limited to 30 searches per hour.
 
-`GET https://www.pricebell.dev/api/v1/search` · **Free** · [API reference](https://www.pricebell.dev/docs)
+`GET https://www.pricebell.dev/api/v1/search` · **Free** · [API reference](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api)
 
 ### Request parameters
 
@@ -174,11 +174,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-[Create a PriceBell account](https://www.pricebell.dev/signup), copy your API key from [your account](https://www.pricebell.dev/app#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.pricebell.dev/api/v1`. Keys start with `pb_`.
+[Create a PriceBell account](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api), copy your API key from [your account](https://www.pricebell.dev/app?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.pricebell.dev/api/v1`. Keys start with `pb_`.
 
 ### How much does it cost?
 
-`GET /search`: Free. PriceBell is free for 5 products; a product checked daily in one country uses about 30 credits a month, each alert email costs 1 credit and failed checks are refunded. See [PriceBell pricing](https://www.pricebell.dev/pricing).
+`GET /search`: Free. PriceBell is free for 5 products; a product checked daily in one country uses about 30 credits a month, each alert email costs 1 credit and failed checks are refunded. See [PriceBell pricing](https://www.pricebell.dev/pricing?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api).
 
 ### Is it really free?
 
@@ -227,19 +227,19 @@ Use PriceBell from your own language with a typed client:
 
 ## Support
 
-- 📚 Read the [API reference](https://www.pricebell.dev/docs).
+- 📚 Read the [API reference](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api).
 - ✉️ Write to [contact@pricebell.dev](mailto:contact@pricebell.dev).
-- 🔑 [Get your API key](https://www.pricebell.dev/signup).
+- 🔑 [Get your API key](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-search-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.pricebell.dev">
+  <a href="https://www.pricebell.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-shopping-search-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="PriceBell" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.pricebell.dev">PriceBell</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.pricebell.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-shopping-search-api">PriceBell</a>. Examples are released under the MIT license.</sub>
 </p>
